@@ -1,9 +1,9 @@
-package com.villalobosMelendez.service.implementaciones;
+package com.chavezalvarado.service.implementaciones;
 
-import com.villalobosMelendez.model.Producto;
-import com.villalobosMelendez.repository.IGenericRepository;
-import com.villalobosMelendez.repository.IProductoRepository;
-import com.villalobosMelendez.service.IProductoService;
+import com.chavezalvarado.model.Producto;
+import com.chavezalvarado.repository.IGenericRepository;
+import com.chavezalvarado.repository.IProductoRepository;
+import com.chavezalvarado.service.IProductoService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

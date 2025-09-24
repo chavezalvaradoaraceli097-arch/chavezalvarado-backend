@@ -1,9 +1,9 @@
-package com.villalobosMelendez.controller;
+package com.chavezalvarado.controller;
 
 
-import com.villalobosMelendez.dto.ProveedorDTO;
-import com.villalobosMelendez.model.Proveedor;
-import com.villalobosMelendez.service.IProveedorService;
+import com.chavezalvarado.dto.ProveedorDTO;
+import com.chavezalvarado.model.Proveedor;
+import com.chavezalvarado.service.IProveedorService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;

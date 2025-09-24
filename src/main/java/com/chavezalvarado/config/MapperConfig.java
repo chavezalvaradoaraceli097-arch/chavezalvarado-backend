@@ -1,4 +1,4 @@
-package com.villalobosMelendez.config;
+package com.chavezalvarado.config;
 
 import org.modelmapper.ModelMapper;
 import org.springframework.context.annotation.Bean;

@@ -1,4 +1,4 @@
-package com.villalobosMelendez.dto;
+package com.chavezalvarado.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotNull;

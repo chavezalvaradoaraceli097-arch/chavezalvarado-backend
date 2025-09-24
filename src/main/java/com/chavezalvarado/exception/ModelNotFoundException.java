@@ -1,4 +1,4 @@
-package com.villalobosMelendez.exception;
+package com.chavezalvarado.exception;
 
 public class ModelNotFoundException extends RuntimeException {
     public ModelNotFoundException(String message) {

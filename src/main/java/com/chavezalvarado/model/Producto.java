@@ -1,4 +1,4 @@
-package com.villalobosMelendez.model;
+package com.chavezalvarado.model;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;

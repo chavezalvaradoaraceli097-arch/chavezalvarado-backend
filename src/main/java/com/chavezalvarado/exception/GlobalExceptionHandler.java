@@ -1,4 +1,4 @@
-package com.villalobosMelendez.exception;
+package com.chavezalvarado.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

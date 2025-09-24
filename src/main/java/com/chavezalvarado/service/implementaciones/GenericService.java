@@ -1,7 +1,7 @@
-package com.villalobosMelendez.service.implementaciones;
-import com.villalobosMelendez.repository.IGenericRepository;
-import com.villalobosMelendez.service.IGenericService;
-import com.villalobosMelendez.exception.ModelNotFoundException;
+package com.chavezalvarado.service.implementaciones;
+import com.chavezalvarado.repository.IGenericRepository;
+import com.chavezalvarado.service.IGenericService;
+import com.chavezalvarado.exception.ModelNotFoundException;
 
 import java.util.List;
 

@@ -1,12 +1,12 @@
-package com.villalobosMelendez.controller;
+package com.chavezalvarado.controller;
 
 import org.springframework.hateoas.*;
 import lombok.RequiredArgsConstructor;
 import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.linkTo;
 import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.methodOn;
-import com.villalobosMelendez.model.Producto;
-import com.villalobosMelendez.dto.ProductoDTO;
-import com.villalobosMelendez.service.IProductoService;
+import com.chavezalvarado.model.Producto;
+import com.chavezalvarado.dto.ProductoDTO;
+import com.chavezalvarado.service.IProductoService;
 import jakarta.validation.Valid;
 import org.modelmapper.ModelMapper;
 import org.springframework.hateoas.CollectionModel;
